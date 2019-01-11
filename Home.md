@@ -16,3 +16,11 @@ DB Server : Redis
 3. Server 접속방법
 - redis-cli
 
+4. 폴더구조
+- app.js => 최초실행되는 파일
+- views 폴더 => ejs파일 모음
+- routes 폴더 => main.js만 사용함.
+
+
+
+
